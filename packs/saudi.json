@@ -1,0 +1,69 @@
+{
+  "app": "LipoSign",
+  "type": "pack",
+  "id": "saudi",
+  "name": { "ar": "عبارات سعودية — المستشفى والحياة اليومية", "en": "Saudi phrases — hospital & daily life" },
+  "note": {
+    "ar": "المعاني فقط. حركات الإشارة تُسجَّل من تبويب «درّب» بواسطة شخص يتقن لغة الإشارة السعودية وفق قاموس الجمعية السعودية للإعاقة السمعية، ثم تُصدَّر الحزمة وتُشارك.",
+    "en": "Meanings only. The sign movements are recorded in “Train” by a fluent Saudi Sign Language signer following the Saudi Association for Hearing Impairment dictionary, then the pack is exported and shared."
+  },
+  "cats": {
+    "reply": { "ar": "ردود", "en": "Replies" },
+    "need": { "ar": "احتياجات", "en": "Needs" },
+    "health": { "ar": "صحة وألم", "en": "Health & pain" },
+    "feel": { "ar": "مشاعر", "en": "Feelings" },
+    "people": { "ar": "أشخاص", "en": "People" },
+    "faith": { "ar": "عبادة", "en": "Worship" }
+  },
+  "words": [
+    { "id": "sa_eeh", "ar": "إيه", "en": "Yes", "cat": "reply" },
+    { "id": "sa_la", "ar": "لا", "en": "No", "cat": "reply" },
+    { "id": "sa_madri", "ar": "مدري", "en": "I don't know", "cat": "reply" },
+    { "id": "sa_tamam", "ar": "تمام", "en": "Fine", "cat": "reply" },
+    { "id": "sa_mashkoor", "ar": "مشكور", "en": "Thanks", "cat": "reply" },
+    { "id": "sa_yaafeek", "ar": "الله يعافيك", "en": "God bless you", "cat": "reply" },
+    { "id": "sa_lahza", "ar": "لحظة", "en": "One moment", "cat": "reply" },
+    { "id": "sa_karrir", "ar": "عيد لو سمحت", "en": "Please repeat", "cat": "reply" },
+
+    { "id": "sa_moya", "ar": "أبي موية", "en": "I want water", "cat": "need" },
+    { "id": "sa_jooan", "ar": "جوعان", "en": "Hungry", "cat": "need" },
+    { "id": "sa_hammam", "ar": "أبي الحمام", "en": "I need the bathroom", "cat": "need" },
+    { "id": "sa_anam", "ar": "أبي أنام", "en": "I want to sleep", "cat": "need" },
+    { "id": "sa_agood", "ar": "أبي أقعد", "en": "I want to sit up", "cat": "need" },
+    { "id": "sa_atmadad", "ar": "أبي أتمدد", "en": "I want to lie down", "cat": "need" },
+    { "id": "sa_mukayif", "ar": "شغّل المكيف", "en": "Turn on the AC", "cat": "need" },
+    { "id": "sa_noor", "ar": "طفّ النور", "en": "Turn off the light", "cat": "need" },
+    { "id": "sa_jawal", "ar": "أبي جوالي", "en": "I want my phone", "cat": "need" },
+    { "id": "sa_nathara", "ar": "أبي نظارتي", "en": "I want my glasses", "cat": "need" },
+
+    { "id": "sa_yaawirni", "ar": "يعورني", "en": "It hurts", "cat": "health" },
+    { "id": "sa_rasi", "ar": "يعورني راسي", "en": "My head hurts", "cat": "health" },
+    { "id": "sa_batni", "ar": "يعورني بطني", "en": "My stomach hurts", "cat": "health" },
+    { "id": "sa_sadri", "ar": "يعورني صدري", "en": "My chest hurts", "cat": "health" },
+    { "id": "sa_tanafas", "ar": "ما أقدر أتنفس", "en": "I can't breathe", "cat": "health" },
+    { "id": "sa_dayekh", "ar": "دايخ", "en": "Dizzy", "cat": "health" },
+    { "id": "sa_ghathayan", "ar": "أحس بغثيان", "en": "I feel nauseous", "cat": "health" },
+    { "id": "sa_bardan", "ar": "بردان", "en": "Cold", "cat": "health" },
+    { "id": "sa_harran", "ar": "حرّان", "en": "Hot", "cat": "health" },
+    { "id": "sa_doctor", "ar": "نادوا الدكتور", "en": "Call the doctor", "cat": "health" },
+    { "id": "sa_nurse", "ar": "نادوا الممرضة", "en": "Call the nurse", "cat": "health" },
+    { "id": "sa_dawa", "ar": "الدوا", "en": "Medicine", "cat": "health" },
+
+    { "id": "sa_khayef", "ar": "خايف", "en": "Scared", "cat": "feel" },
+    { "id": "sa_taaban", "ar": "تعبان", "en": "Tired", "cat": "feel" },
+    { "id": "sa_zahgan", "ar": "زهقان", "en": "Bored", "cat": "feel" },
+    { "id": "sa_mertah", "ar": "مرتاح", "en": "Comfortable", "cat": "feel" },
+    { "id": "sa_metdayeg", "ar": "متضايق", "en": "Upset", "cat": "feel" },
+
+    { "id": "sa_ummi", "ar": "أمي", "en": "My mother", "cat": "people" },
+    { "id": "sa_abooy", "ar": "أبوي", "en": "My father", "cat": "people" },
+    { "id": "sa_zawji", "ar": "زوجي", "en": "My husband", "cat": "people" },
+    { "id": "sa_zawjati", "ar": "زوجتي", "en": "My wife", "cat": "people" },
+    { "id": "sa_eyali", "ar": "عيالي", "en": "My children", "cat": "people" },
+    { "id": "sa_ahli", "ar": "وين أهلي؟", "en": "Where is my family?", "cat": "people" },
+
+    { "id": "sa_wudu", "ar": "أبي أتوضأ", "en": "I want to do wudu", "cat": "faith" },
+    { "id": "sa_asalli", "ar": "أبي أصلي", "en": "I want to pray", "cat": "faith" },
+    { "id": "sa_qibla", "ar": "وين القبلة؟", "en": "Where is the qibla?", "cat": "faith" }
+  ]
+}
